@@ -1,0 +1,8 @@
+{
+  "name": "parts-reservation-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.2.0" },
+  "scripts": { "start": "node server.js", "test": "node --test reservations.test.js" }
+}
